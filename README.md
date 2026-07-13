@@ -91,4 +91,4 @@ This project aims to estimate engine RUL using historical sensor measurements co
 
 ## Author
 
-Parth Burande
+Parth Burande,Nikhil Sharma , Manav Kumar Deo , Palash Gaur , Utkarsh Sharma
